@@ -2,7 +2,7 @@
 
 This repository provides a complete guide to set up and operate a CNC Drawing Machine using Arduino with GRBL, Inkscape, and UGS (Universal G-code Sender).
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete CNC Drawing Machine – Setup and Usage Guide guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/cnc-drawing-machine/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete CNC drawing machine guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/cnc-drawing-machine/).
 
 ## Required Software
 
